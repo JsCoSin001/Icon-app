@@ -1,0 +1,306 @@
+{
+  "version": "1.0.0",
+  "viewBox": "0 0 24 24",
+  "icons": [
+    {
+      "name": "code",
+      "outline": "outline/code.svg",
+      "solid": "solid/code.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "terminal",
+      "outline": "outline/terminal.svg",
+      "solid": "solid/terminal.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "file",
+      "outline": "outline/file.svg",
+      "solid": "solid/file.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "file-code",
+      "outline": "outline/file-code.svg",
+      "solid": "solid/file-code.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "folder",
+      "outline": "outline/folder.svg",
+      "solid": "solid/folder.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "folder-open",
+      "outline": "outline/folder-open.svg",
+      "solid": "solid/folder-open.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "search",
+      "outline": "outline/search.svg",
+      "solid": "solid/search.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "settings",
+      "outline": "outline/settings.svg",
+      "solid": "solid/settings.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "bug",
+      "outline": "outline/bug.svg",
+      "solid": "solid/bug.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "play",
+      "outline": "outline/play.svg",
+      "solid": "solid/play.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "pause",
+      "outline": "outline/pause.svg",
+      "solid": "solid/pause.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "stop",
+      "outline": "outline/stop.svg",
+      "solid": "solid/stop.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "refresh",
+      "outline": "outline/refresh.svg",
+      "solid": "solid/refresh.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "check",
+      "outline": "outline/check.svg",
+      "solid": "solid/check.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "close",
+      "outline": "outline/close.svg",
+      "solid": "solid/close.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "plus",
+      "outline": "outline/plus.svg",
+      "solid": "solid/plus.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "minus",
+      "outline": "outline/minus.svg",
+      "solid": "solid/minus.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "git-branch",
+      "outline": "outline/git-branch.svg",
+      "solid": "solid/git-branch.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "git-commit",
+      "outline": "outline/git-commit.svg",
+      "solid": "solid/git-commit.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "git-merge",
+      "outline": "outline/git-merge.svg",
+      "solid": "solid/git-merge.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "git-pull-request",
+      "outline": "outline/git-pull-request.svg",
+      "solid": "solid/git-pull-request.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "database",
+      "outline": "outline/database.svg",
+      "solid": "solid/database.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "server",
+      "outline": "outline/server.svg",
+      "solid": "solid/server.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "cloud",
+      "outline": "outline/cloud.svg",
+      "solid": "solid/cloud.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "upload",
+      "outline": "outline/upload.svg",
+      "solid": "solid/upload.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "download",
+      "outline": "outline/download.svg",
+      "solid": "solid/download.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "package",
+      "outline": "outline/package.svg",
+      "solid": "solid/package.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "container",
+      "outline": "outline/container.svg",
+      "solid": "solid/container.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "cpu",
+      "outline": "outline/cpu.svg",
+      "solid": "solid/cpu.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "memory",
+      "outline": "outline/memory.svg",
+      "solid": "solid/memory.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "network",
+      "outline": "outline/network.svg",
+      "solid": "solid/network.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "api",
+      "outline": "outline/api.svg",
+      "solid": "solid/api.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "link",
+      "outline": "outline/link.svg",
+      "solid": "solid/link.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "lock",
+      "outline": "outline/lock.svg",
+      "solid": "solid/lock.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "unlock",
+      "outline": "outline/unlock.svg",
+      "solid": "solid/unlock.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "shield",
+      "outline": "outline/shield.svg",
+      "solid": "solid/shield.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "key",
+      "outline": "outline/key.svg",
+      "solid": "solid/key.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "warning",
+      "outline": "outline/warning.svg",
+      "solid": "solid/warning.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "info",
+      "outline": "outline/info.svg",
+      "solid": "solid/info.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "error",
+      "outline": "outline/error.svg",
+      "solid": "solid/error.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "console-log",
+      "outline": "outline/console-log.svg",
+      "solid": "solid/console-log.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "clipboard",
+      "outline": "outline/clipboard.svg",
+      "solid": "solid/clipboard.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "copy",
+      "outline": "outline/copy.svg",
+      "solid": "solid/copy.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "trash",
+      "outline": "outline/trash.svg",
+      "solid": "solid/trash.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "edit",
+      "outline": "outline/edit.svg",
+      "solid": "solid/edit.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "save",
+      "outline": "outline/save.svg",
+      "solid": "solid/save.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "layout",
+      "outline": "outline/layout.svg",
+      "solid": "solid/layout.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "braces",
+      "outline": "outline/braces.svg",
+      "solid": "solid/braces.svg",
+      "solidMode": "tile-knockout"
+    },
+    {
+      "name": "chart",
+      "outline": "outline/chart.svg",
+      "solid": "solid/chart.svg",
+      "solidMode": "silhouette"
+    },
+    {
+      "name": "rocket",
+      "outline": "outline/rocket.svg",
+      "solid": "solid/rocket.svg",
+      "solidMode": "tile-knockout"
+    }
+  ]
+}
